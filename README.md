@@ -1,2 +1,2 @@
 # Python-OOPs
-A repo that covers everything about OOps with Python.
+A repo that covers everything about OOPs with Python.
