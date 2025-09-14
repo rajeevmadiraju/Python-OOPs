@@ -1,0 +1,4 @@
+Class and Object
+Class has data and attributes
+why is python called OOPs
+why is python called OOPs -  Because everything in python (data structure, type, etc) are all objects.
